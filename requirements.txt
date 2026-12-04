@@ -7,9 +7,9 @@ apeye-core==1.1.5 ; python_version >= "3.11" and python_version < "4.0" \
 apeye==1.4.1 ; python_version >= "3.11" and python_version < "4.0" \
     --hash=sha256:14ea542fad689e3bfdbda2189a354a4908e90aee4bf84c15ab75d68453d76a36 \
     --hash=sha256:44e58a9104ec189bf42e76b3a7fe91e2b2879d96d48e9a77e5e32ff699c9204e
-astroid==4.3.4 ; python_version >= "3.11" and python_version < "4.0" \
-    --hash=sha256:2bcd0d02648a443a4b818c952c3550091989daefac3c12d3b83b2289482e0818 \
-    --hash=sha256:d515a105722b72098bbe82d430d65e635f742b6cbac3bdfaf8b7c188b87c5e39
+astroid==4.4.0 ; python_version >= "3.11" and python_version < "4.0" \
+    --hash=sha256:0bd494e22eacc286a3bf37cc3b3e61bc99adc5c05dbf510c86fb66ef3d6ef74d \
+    --hash=sha256:71209faedbcdf7e1dac69e371fcc243bc17fbed08c605e6578bb706bb8408b6a
 autodocsumm==0.2.15 ; python_version >= "3.11" and python_version < "4.0" \
     --hash=sha256:dbe6fabcaeae4540748ea9b3443eb76c2692e063d44f004f67c424610a5aca9a \
     --hash=sha256:eaf431e7a5a39e41a215311173c8b95e83859059df1ccf3b79c64bf3d5582b3c

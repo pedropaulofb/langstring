@@ -1076,9 +1076,9 @@ poetry-core==2.5.0 ; python_version >= "3.11" and python_version < "4.0" \
 poetry-plugin-export==1.10.2 ; python_version >= "3.11" and python_version < "4.0" \
     --hash=sha256:36c344f5876e55489b4c1001b6151eccc86eb02ec1d2f21b132cfe190dc736b1 \
     --hash=sha256:f210c3f3c3155a51b83d37380884766a4f3fa62895adde2f3a11addb665eb5a2
-poetry==2.5.2 ; python_version >= "3.11" and python_version < "4.0" \
-    --hash=sha256:131d6a565f809436918a5aafed34e7013038fc73b4f7b64640dc278f14adc4ea \
-    --hash=sha256:fa8f10da214f180c11a55e0a468d4ca9d05d984c14de4d5c53e404fe4eec8215
+poetry==2.5.3 ; python_version >= "3.11" and python_version < "4.0" \
+    --hash=sha256:63ef7b008e6a2372c5c1747bf3d5247df2320005dbefaa3c3fc82669e63ba497 \
+    --hash=sha256:8c8d5c7031bc1953d04b310152e72ad3ee2dae17bcc979a16dae4aecf38f2ee9
 pre-commit==4.7.0 ; python_version >= "3.11" and python_version < "4.0" \
     --hash=sha256:1f3deee12b914c8fa184bd2b5953391c2e4f36763e403d4a23dc9983fa7c6e86 \
     --hash=sha256:2e229038ad3656081b70c27913157e4b636ef306f643f024a8a8e3f0f7b2f877
